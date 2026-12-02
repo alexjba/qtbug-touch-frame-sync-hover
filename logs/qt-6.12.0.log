@@ -1,0 +1,8 @@
+********* Start testing of qmltestrunner *********
+Config: Using QtTest library 6.12.0, Qt 6.12.0 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.3)), macos 26.6.2
+PASS   : qmltestrunner::TouchHold::initTestCase()
+FAIL!  : qmltestrunner::TouchHold::test_mouseOnlyHoverHandler() 'mouse-only HoverHandler became hovered while a finger was held' returned FALSE. ()
+   Loc: [./tests/tst_touchhold.qml(30)]
+PASS   : qmltestrunner::TouchHold::cleanupTestCase()
+Totals: 2 passed, 1 failed, 0 skipped, 0 blacklisted, 507ms
+********* Finished testing of qmltestrunner *********
